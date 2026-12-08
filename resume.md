@@ -10,13 +10,19 @@ line. It is intended to be used for contact details -->
 
 <!-- The paragraph after the h1 and ul and before the first h2 is optional. It
 is intended to be used for a short summary. -->
-Full-Stack Software Engineer with focus on database-heavy applications, cloud infrastructure, HPC, and life science. Adopts AI-driven development methods.
+Full-stack software engineer specializing in cloud infrastructure and database-heavy applications, with experience in life sciences and high-performance computing.
 
 ## Experience
 
 <!-- You have to wrap the "left" and "right" half of these headings in spans by
 hand -->
-### <span>Challenger, Gauntlet AI</span> <span>Jun 2025 -- Present</span>
+### <span>Othram, Inc.</span> <span>Sep 2025 -- Present</span>
+
+ - Develop modern enterprise software with AI coding agents.
+ - Manage AWS and Google Cloud (GCP) infrastructure using OpenTofu for infrastructure as code.
+ - Led the effort to bring software projects into TX-RAMP compliance.
+
+### <span>Challenger, Gauntlet AI</span> <span>Jun 2025 -- Aug 2025</span>
 
 gauntletai.com
 
@@ -58,11 +64,3 @@ University of Alabama at Birmingham, School of Optometry - Vision Science
 
  - [Cirulli, E. T. et al. Exome sequencing in amyotrophic lateral sclerosis identifies risk genes and pathways](https://science.sciencemag.org/content/347/6229/1436/tab-article-info) *Science* 347(6229), 1436-1441 (2015)
  - [Neale, B. M. et al. Patterns and rates of exonic de novo mutations in autism spectrum disorders](https://www.nature.com/articles/nature11011) *Nature* 485(7397), 242-245 (2012)
-
-## Skills
-
- - Programming: Python, Javascript, R, C, Bash, Java
- - Development Tools: Claude Code, Cursor, Linux, Git, PostgreSQL, MySQL, Nginx
- - Cloud: AWS, OpenStack, DigitalOcean
- - Web development: HTML, CSS, REST, AlpineJS
- - Frameworks: Flask, SQLAlchemy, Django, pandas, pytorch, sklearn

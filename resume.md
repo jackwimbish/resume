@@ -6,7 +6,7 @@ line. It is intended to be used for contact details -->
 - <wimbishjack@gmail.com>
 - [linkedin](https://www.linkedin.com/in/jack-wimbish/)
 - [github](https://github.com/jackwimbish)
-- Birmingham, AL, USA
+- The Woodlands, TX, USA
 
 <!-- The paragraph after the h1 and ul and before the first h2 is optional. It
 is intended to be used for a short summary. -->

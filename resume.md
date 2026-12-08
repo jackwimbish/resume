@@ -16,7 +16,7 @@ Full-stack software engineer specializing in cloud infrastructure and database-h
 
 <!-- You have to wrap the "left" and "right" half of these headings in spans by
 hand -->
-### <span>Othram, Inc.</span> <span>Sep 2025 -- Present</span>
+### <span>Senior Software Engineer, Othram, Inc.</span> <span>Sep 2025 -- Present</span>
 
  - Develop modern enterprise software with AI coding agents.
  - Manage AWS and Google Cloud (GCP) infrastructure using OpenTofu for infrastructure as code.
